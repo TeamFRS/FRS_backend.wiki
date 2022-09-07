@@ -14,23 +14,17 @@
 ### 성공(예시)
 ```
 {
-    {
-    "id": 0,
-    "user_id": "hannah05291@gmail.com",
-    "user_pw": "0000",
-    "user_address": "asdf",
-    "user_name": "hellooo",
-    "user_store": "hi",
-    "user_image": "null",
-    "user_grade": 2,
-    "emailAuth": true
-}
+    "response": "success",
+    "message": "성공적으로 인증메일을 보냈습니다.",
+    "data": null
 }
 ```
 ### 실패
 ```
 {
-    
+    "response": "error",
+    "message": "인증메일을 보내는데 문제가 발생했습니다.",
+     exception
 }
 ```
 
