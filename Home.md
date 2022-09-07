@@ -14,3 +14,9 @@
 * [[GET] 인증 이메일 전송](https://github.com/TeamFRS/FRS_backend/wiki/%5BGET%5D-%EC%9D%B8%EC%A6%9D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A0%84%EC%86%A1)
 
 
+## **review**
+* [POST] 리뷰 페이지 작성
+* [POST] 리뷰 페이지 삭제
+* [GET] 리뷰 페이지 조회
+
+
