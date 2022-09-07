@@ -14,16 +14,16 @@
 ### 성공(예시)
 ```
 {
-    {
+   {
     "id": 0,
-    "user_id": "hannah05291@gmail.com",
-    "user_pw": "0000",
-    "user_address": "asdf",
-    "user_name": "hellooo",
-    "user_store": "hi",
+    "user_id": "yrsong295@gmail.com",
+    "user_pw": "test_pw",
+    "user_address": "test_address",
+    "user_name": "test_name",
+    "user_store": "test_store",
     "user_image": "null",
     "user_grade": 2,
-    "emailAuth": true
+    "emailAuth": false
 }
 }
 ```
