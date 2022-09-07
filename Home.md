@@ -17,6 +17,6 @@
 ## **review**
 * [[POST] 리뷰 작성 // 미완성](https://github.com/TeamFRS/FRS_backend/wiki/%5BPOST%5D-%EB%A6%AC%EB%B7%B0-%EC%9E%91%EC%84%B1-(%EB%AF%B8%EC%99%84%EC%84%B1%EC%9E%84))
 * [[POST] 리뷰 삭제](https://github.com/TeamFRS/FRS_backend/wiki/%5BPOST%5D-%EB%A6%AC%EB%B7%B0-%EC%82%AD%EC%A0%9C)
-* [GET] 리뷰 페이지 조회
+* [[GET] 리뷰 조회](https://github.com/TeamFRS/FRS_backend/wiki/%5BGET%5D-%EB%A6%AC%EB%B7%B0-%EC%A1%B0%ED%9A%8C)
 
 
