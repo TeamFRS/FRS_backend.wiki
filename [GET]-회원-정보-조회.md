@@ -1,11 +1,11 @@
 
 > | 메소드 | 경로 | 짧은 설명 |
 > |:--------|:--------:|--------:|
-> | GET | /api/api/member/UserProfile/{실제 유저아이디} | 회원 정보 조회|
+> | GET | /api/member/UserProfile/{실제 유저아이디} | 회원 정보 조회|
 
 ### 요청 예시
 ```
-{baseURL}/api/api/member/UserProfile/{실제 유저아이디}
+{baseURL}/api/member/UserProfile/{실제 유저아이디}
 ```
 
 ### 요청 바디
