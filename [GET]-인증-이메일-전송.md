@@ -1,7 +1,7 @@
 
 > | 메소드 | 경로 | 짧은 설명 |
 > |:--------|:--------:|--------:|
-> | GET | /api/member/register | 인증 이메일 전송|
+> | GET | /api/member/send-verify/{user_id} | 인증 이메일 전송|
 
 ### 요청 예시
 ```
