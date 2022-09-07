@@ -1,11 +1,11 @@
 
 > | 메소드 | 경로 | 짧은 설명 |
 > |:--------|:--------:|--------:|
-> | GET | /api/member/send-verify/{user_id} | 인증 이메일 전송|
+> | GET | /api/member/send-verify/{실제 유저 아이디} | 인증 이메일 전송|
 
 ### 요청 예시
 ```
-{baseURL}/api/member/register
+{baseURL}/api/member/send-verify/{실제 유저 아이디} 
 ```
 
 ### 요청 바디
