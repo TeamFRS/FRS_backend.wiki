@@ -10,4 +10,6 @@
 * [[[POST] 회원가입](https://github.com/TeamFRS/FRS_backend/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 * [GET] 로그아웃
 * [[GET] 회원 정보 조회](https://github.com/TeamFRS/FRS_backend/wiki/%5BGET%5D-%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+* [[POST] 인증 이메일 확인](https://github.com/TeamFRS/FRS_backend/wiki/%5BPOST%5D-%EC%9D%B8%EC%A6%9D-%EC%9D%B4%EB%A9%94%EC%9D%BC-%ED%99%95%EC%9D%B8)
+
 
